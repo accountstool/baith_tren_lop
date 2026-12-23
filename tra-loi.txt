@@ -1,0 +1,24 @@
+Họ tên: Trần Mạnh Hoa
+Mã sinh viên: B26DTCN081
+Lớp: CNTT1
+Mã đề A
+
+Câu 1
+- Vì đường dẫn tới file css đang bị sai
+- <link rel="stylesheet" href="css/style.css">
+- Nếu chỉ sửa trong Elements rồi tải lại thì màu sẽ không còn
+- Nếu muốn lưu lâu dài em sẽ sửa trong file css
+Câu 2
+<form action="/tim" method="get">
+  <label for="q">Từ khóa</label>
+  <input id="q" name="q" value="anh pho">
+  <input type="radio" name="buoi" value="sang" checked>
+  <input type="checkbox" name="tang" value="1">
+  <button>Tìm</button>
+</form>
+
+-Ô đánh dấu không có trong dữ liệu bởi vì nó đang ở trạng thái unchecked khi đó giá trị gửi đi là trống, nó chỉ có giá trị tang=1 khi mà ở trạng thái checked
+Câu 3
+- Chữ A có màu teal, chữ B có màu purple
+- Vì ở chữ A được gắn với class note đươc set màu teal so với các cấp thì nó to hơn thẻ p, còn B có màu vì ở css đã set màu purple cho thẻ p
+- Quy tắc để A đổi sang màu navy : .note { color: navy; }

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chụp ảnh phố | Xưởng Nâu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p>Xưởng Nâu <a href="#dangky">Đăng ký</a></p>
+    </header>
+
+    <main>
+        <section> 
+            <h1>Chụp ảnh phố</h1>
+            <img src="images/cam.svg" alt="Ảnh cam" width="300">
+            <p>Ánh sáng và góc máy. <strong> Chỉ còn 8 chỗ.</strong></p>
+            <ul>
+                <li>Chụp ngược sáng</li>
+                <li>Bố cục đường phố</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Lịch học</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ca</th> 
+                        <th>Giờ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Sáng</td>
+                        <td>08:00</td>
+                    </tr>
+                    <tr>
+                        <td>Chiều</td>
+                        <td>14:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="dangky">
+            <h2>Đăng ký</h2>
+            <form action="/dang-ky" method="post">
+                <div class="forms">
+                    <label for="ten">Họ tên</label>
+                    <input type="text" name="ten" id="ten" class="ten" required>
+                </div>
+                <div class="forms">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div class="forms">
+                    <label for="ca">Ca học</label>
+                    <select name="ca" id="ca">
+                        <option value="sang" selected>Sáng</option>
+                        <option value="chieu">Chiều</option>
+                    </select>
+                </div>
+                <div class="forms">
+                    <button type="submit">Giữ chỗ</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Liên hệ Xưởng Nâu tại sảnh B</p>
+    </footer>
+</body>
+</html>
