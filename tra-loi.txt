@@ -16,7 +16,8 @@ Câu 2
   <input type="checkbox" name="tang" value="1">
   <button>Tìm</button>
 </form>
-
+- Đường dẫn trc sửa ; /tim?buoi=sang
+- Đường dẫn sau sửa /tim?q=anh+pho&buoi=sang
 -Ô đánh dấu không có trong dữ liệu bởi vì nó đang ở trạng thái unchecked khi đó giá trị gửi đi là trống, nó chỉ có giá trị tang=1 khi mà ở trạng thái checked
 Câu 3
 - Chữ A có màu teal, chữ B có màu purple
